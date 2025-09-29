@@ -1,0 +1,14 @@
+project:
+  type: manuscript
+
+execute:
+  freeze: auto
+
+format:
+  html:
+    toc: true
+    comments:
+      hypothesis: false
+  docx: default
+  jats: default
+  pdf: default

@@ -1,0 +1,7 @@
+---
+title: "Reproducible Quarto Document"
+---
+
+This is a reproducible Quarto document using the defaults.
+It is written in Markdown and contains no embedded code.
+Running `quarto preview` works for the first few renders, then fails if a notebook is included in the directory.
